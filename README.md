@@ -1,4 +1,6 @@
-=> Double click start.bat to run the system in your preferred browser.
+[🚀 Visit VeriFly Live](https://verifl-y.vercel.app/)
+
+=>Click the link below to explore and test our project:
 
 => Tap "START VERIFICATION" to start the verification.
 
