@@ -1,6 +1,6 @@
 [🚀 Visit VeriFly Live](https://verifl-y.vercel.app/)
 
-=>Click the link below to explore and test our project:
+=>Click the link above to explore and test our project:
 
 => Tap "🚀 Visit VeriFly Live" to start the verification.
 
