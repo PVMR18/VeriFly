@@ -2,7 +2,7 @@
 
 =>Click the link below to explore and test our project:
 
-=> Tap "START VERIFICATION" to start the verification.
+=> Tap "🚀 Visit VeriFly Live" to start the verification.
 
 =>Click the "Arrival" button to change set the system for preferred pathway using officer PIN="482915" (Depending on the pathway i.e. "Arrival/Departure" system will ask all required documents).
 
